@@ -1,0 +1,210 @@
+{
+  "itinerari": [
+    {
+      "id": "morante_roma",
+      "nome": "Roma secondo Elsa Morante",
+      "sottotitolo": "Una passeggiata per Roma in ricordo di Elsa Morante",
+      "personaggio": {
+        "nome": "Elsa Morante",
+        "anni": "1912-1985",
+        "professione": "Scrittrice",
+        "nazionalita": "Italiana",
+        "biografia_breve": "Elsa Morante (Roma, 1912-1985) è stata una delle più importanti scrittrici italiane del Novecento, nota per uno stile narrativo originale, sospeso tra realismo, fiaba e introspezione psicologica. Nelle sue opere ha esplorato temi come: l'infanzia, l'emarginazione e la violenza della storia nei confronti dei più deboli.",
+        "immagine": "morante.jpg",
+        "opere_correlate": [
+          "L'Isola di Arturo (1957)",
+          "La Storia (1974)",
+          "Menzogna e Sortilegio (1948)"
+        ]
+      },
+       "tema": "Letteratura - Novecento",
+      "categoria": "Arte e Cultura",
+      "durata_totale_ore": 4,
+      "difficolta": "facile",
+      
+      "immagine_copertina": "https://as2.ftcdn.net/v2/jpg/03/02/27/89/1000_F_302278933_X3XDAAAZMVWsoUsUkSDNV0olousjVwtt.jpg",
+      
+      "distanza_totale_km": 9,
+      "periodo_consigliato": "Primavera",
+      "stagione_migliore": ["marzo", "aprile", "maggio", "settembre", "ottobre"],
+      
+      "descrizione": "Un itinerario letterario nei luoghi di Roma legati a Elsa Morante. Attraverso quartieri simbolo come Testaccio, il Ghetto e San Lorenzo, il percorso racconta la città durante la guerra e la vita quotidiana narrata nei suoi romanzi.",
+      
+      "note_logistiche": "Percorso facilmente percorribile con mezzi pubblici (alcune tratte sono consigliabili a piedi per godere della bellezza della città). Si consiglia di portare acqua e scarpe comode.",
+      
+      "accessibilita": "Tutte le tappe sono raggiungibili con mezzi pubblici.",
+      
+      "costo_stimato": "Gratuito",
+      "tappe": [
+  {
+    "numero": 1,
+    "poi_id": "testaccio",
+    "orario_consigliato": "09:00",
+    "momento_giornata": "mattino",
+    "durata_visita_min": 40,
+    "coordinate": [41.8758, 12.4768],
+    "foto_task": "Cosa fotografare: Il numero civico o lo scorcio del palazzo all'incrocio di Via Bodoni dove Elsa Morante visse i primi anni di matrimonio con Alberto Moravia.",
+    "nome": "Testaccio",
+    "descrizione_breve": "Quartiere centrale ne \"La Storia\"",
+    
+    "storia": "Testaccio rappresenta la Roma popolare durante la Seconda Guerra Mondiale, ambiente fondamentale del romanzo \"La Storia\".",
+    "curiosita": "Qui si svolgono molte vicende della vita di Ida e Useppe.",
+    
+    "esperienza_culturale": {
+      "musica": {
+        "brano": "Nuvole Bianche",
+        "compositore": "Ludovico Einaudi",
+        "YouTube url": "https://youtu.be/4VR-6AS0-l4?si=UX2x2JHX2fdjsN_q"
+      
+      },
+      "letteratura": {
+        "citazione": "La storia è uno scandalo che dura da diecimila anni.",
+        "autore": "Elsa Morante",
+        "opera": "La Storia",
+        "anno": 1974
+      },
+      "atmosfera": {
+        "luce": "mattino luminoso",
+        "temperatura_stimata": "18-22°C",
+        "affollamento": "moderato",
+        "emozione_target": "riflessione"
+      }
+      
+    }
+  },
+
+  {
+    "numero": 2,
+    "poi_id": "ghetto",
+    "orario_consigliato": "11:00",
+    "momento_giornata": "mattino",
+    "durata_visita_min": 50,
+    "coordinate": [41.8929, 12.4769],
+    "foto_task": "Cosa fotografare: I resti romani del Portico che si mescolano alle case medievali, cercando di includere nel frame una delle 'Pietre d'inciampo'",
+    "nome": "Ghetto Ebraico - Portico d’Ottavia",
+    "descrizione_breve": "Luogo simbolo della memoria storica",
+    
+    "storia": "Il Ghetto Ebraico è uno dei luoghi più importanti della memoria della persecuzione durante la guerra.",
+    "curiosita": "Nel romanzo \"La Storia\" si percepisce il dramma della comunità ebraica.",
+    
+    "esperienza_culturale": {
+      "musica": {
+        "brano": "Schindler's List theme",
+        "compositore": "John Williams",
+        "YouTube url": "https://youtu.be/057A1RdssoU?si=G8xND0mF2h2H5Gzf"
+      
+      },
+      "letteratura": {
+        "citazione": "Nessuno può sfuggire alla storia.",
+        "autore": "Elsa Morante",
+        "opera": "La Storia",
+        "anno": 1974
+      },
+      "atmosfera": {
+        "luce": "chiara e vivace",
+        "temperatura_stimata": "22-26°C",
+        "affollamento": "moderato",
+        "emozione_target": "memoria"
+      }
+    }
+  },
+
+    {
+    "numero": 3,
+    "poi_id": "piazza_popolo",
+    "orario_consigliato": "14:00",
+    "momento_giornata": "pomeriggio",
+    "durata_visita_min": 40,
+    "coordinate": [41.9109, 12.4768],
+    "foto_task": "Cosa fotografare: Non la piazza intera, ma l'imbocco di Via del Corso guardando verso l'alto, cercando di catturare la grandezza dei palazzi nobiliari.",
+    "nome": "Piazza del Popolo - Via dell’Oca",
+    "descrizione_breve": "Zona legata alla vita privata della scrittrice",
+    
+    "storia": "Via dell’Oca è il luogo dove Elsa Morante visse per molti anni.",
+    "curiosita": "Qui scrisse alcune delle sue opere più importanti.",
+    
+    "esperienza_culturale": {
+      "musica": {
+        "brano": "Vivaldi Variation (Arr. for Piano from Concerto for Strings in G Minor)",
+        "compositore": "Florian Christl",
+        "YouTube url": "https://youtu.be/EXgNlueMu6k?si=2V5dZ3KcvROfYsJv"
+      
+      },
+      
+      "letteratura": {
+        "citazione": "Ogni destino è unico e irripetibile.",
+        "autore": "Elsa Morante",
+        "opera": "L'isola di Arturo",
+        "anno": 1957
+      },
+      "atmosfera": {
+        "luce": "calda del pomeriggio",
+        "temperatura_stimata": "20-24°C",
+        "affollamento": "alto",
+        "emozione_target": "ispirazione"
+      }
+    }
+  },
+
+  {
+    "numero": 4,
+    "poi_id": "san_lorenzo",
+    "orario_consigliato": "17:30",
+    "momento_giornata": "tramonto",
+    "durata_visita_min": 45,
+    "coordinate": [41.8986, 12.5145],
+    "foto_task": "Cosa fotografare: Uno dei tanti murales o le pareti ancora segnate dalle schegge del bombardamento del 1943.",
+    "nome": "San Lorenzo",
+    "descrizione_breve": "Quartiere colpito dai bombardamenti",
+    
+    "storia": "San Lorenzo fu duramente bombardato nel 1943, evento centrale nella memoria collettiva romana.",
+    "curiosita": "Nel romanzo \"La Storia\" questo episodio è raccontato con grande intensità.",
+    
+    "esperienza_culturale": {
+     "musica": {
+        "brano": "Experience",
+        "compositore": "Ludovico Einaudi",
+        "YouTube url": "https://youtu.be/1e9B31FLT-s?si=C9IwEA7WkAOsuzPb"
+      
+      },
+      "letteratura": {
+        "citazione": "La guerra distrugge tutto, ma non la memoria.",
+        "autore": "Elsa Morante",
+        "opera": "La Storia",
+        "anno": 1974
+      },
+      "atmosfera": {
+        "luce": "tramonto dorato",
+        "temperatura_stimata": "18-22°C",
+        "affollamento": "basso",
+        "emozione_target": "nostalgia"
+      }
+    }
+  }
+],
+      "mappa_percorso": {
+        "polyline_encoded": "esempio_encoded_string",
+        "colore_percorso": "#e74c3c",
+        "stile_linea": "dashed"
+      },
+      "consigli_pratici": [
+        "Portare bottiglia d'acqua riutilizzabile (fontanelle romane lungo il percorso)",
+        "Scarpe comode obbligatorie (6.5 km a piedi)",
+        "Cappello e crema solare per mezzogiorno",
+        "Cuffie per ascoltare la musica",
+        "Considerare pausa pranzo dopo Piazza Del Popolo (molti ristoranti in zona)"
+      ],
+      "migliore_periodo_anno": "Marzo-Maggio o Settembre-Ottobre (luce migliore, temperature miti)",
+      "sconsigliato": ["Piena estate (troppo caldo a mezzogiorno)", "Gennaio-Febbraio (alba troppo tarda)"],
+      "cosa_portare": [
+        "Smartphone con app mappe",
+        "Cuffie/auricolari",
+        "Bottiglia acqua",
+        "Cappello",
+        "Crema solare",
+        "Snack energetici",
+        "Batteria portatile"
+      ]
+    }
+  ]
+}
